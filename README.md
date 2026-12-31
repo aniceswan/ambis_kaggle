@@ -1,6 +1,6 @@
 # Kaggle Learn: semua course dalam satu repo
 
-Repo ini berisi **materi asli** dari 15 course di [Kaggle Learn](https://www.kaggle.com/learn): notebook tutorial dan notebook latihan (exercise) tiap lesson, disusun per course dan diurutkan jadi roadmap belajar.
+Repo ini berisi **materi asli** dari 17 course [Kaggle Learn](https://www.kaggle.com/learn), yaitu notebook tutorial dan notebook latihan (exercise) tiap lesson, disusun per course dan diurutkan jadi roadmap belajar. Isinya 15 course yang tampil di halaman Kaggle Learn, plus Intro to Deep Learning dan Computer Vision yang masih ada di Kaggle tapi sudah tidak tampil di halaman itu.
 
 Sumber notebook-nya adalah repo resmi Kaggle, [Kaggle/learntools](https://github.com/Kaggle/learntools) (folder `notebooks/`, lisensi Apache 2.0). Macro template di notebook mentah sudah di-render jadi notebook siap pakai, sama seperti versi yang tayang di Kaggle. Output sel sengaja dikosongkan, jadi kamu jalankan sendiri.
 
@@ -25,8 +25,11 @@ Ikuti urutan nomor. Kolom "Disarankan sebelumnya" adalah saran urutan, bukan sya
 | 13 | [Geospatial Analysis](courses/13-geospatial-analysis/) | 5 | Pandas | Legacy |
 | 14 | [Intro to AI Ethics](courses/14-intro-to-ai-ethics/) | 5 | - (Intro to ML membantu) | Legacy |
 | 15 | [Intro to Game AI and Reinforcement Learning](courses/15-intro-to-game-ai-and-reinforcement-learning/) | 4 + 1 bonus | Python | Legacy |
+| 16 | [Intro to Deep Learning](courses/16-intro-to-deep-learning/) | 6 + 1 bonus | Intermediate Machine Learning | Tidak tampil di halaman Learn |
+| 17 | [Computer Vision](courses/17-computer-vision/) | 6 | Intro to Deep Learning | Tidak tampil di halaman Learn |
 
 Jalur singkat kalau fokus ke machine learning: 1 → 2 → 3 → 5 → 6 → 8 → 11.
+Jalur deep learning: 1 → 2 → 3 → 5 → 6 → 16 → 17.
 Jalur analis data: 1 → 2 → 3 → 4 → 7 → 9 → 10.
 
 ## Struktur repo
@@ -60,7 +63,7 @@ Folder `bonus-...` berisi lesson tambahan yang di Kaggle tidak wajib buat sertif
    pip install jupyter numpy pandas matplotlib seaborn scikit-learn xgboost
    pip install git+https://github.com/Kaggle/learntools.git
    ```
-   `learntools` dipakai notebook latihan buat ngecek jawaban. Beberapa course butuh library tambahan, misalnya `geopandas folium` (Geospatial), `shap pdpbox eli5` (Explainability), `kaggle-environments` (Game AI), `google-cloud-bigquery` (SQL).
+   `learntools` dipakai notebook latihan buat ngecek jawaban. Beberapa course butuh library tambahan, misalnya `geopandas folium` (Geospatial), `shap pdpbox eli5` (Explainability), `kaggle-environments` (Game AI), `google-cloud-bigquery` (SQL), `tensorflow` (Deep Learning, Computer Vision).
 2. Dataset tidak ikut disimpan di repo (ukurannya besar dan lisensinya beda-beda). Sebagai gantinya, tiap notebook yang butuh data punya sel **Siapkan dataset** di bagian atas. Sel itu otomatis dilewati di Kaggle, dan di laptop atau Colab akan download dataset lewat `kagglehub` ke folder `input/` di dalam folder course, persis di path yang dibaca kode aslinya (`../input/<nama-dataset>/...`). Yang perlu kamu siapkan:
    - `pip install kagglehub`
    - Token API Kaggle: kaggle.com > Settings > API > **Create New Token**, simpan `kaggle.json` di `~/.kaggle/` (atau set `KAGGLE_USERNAME` dan `KAGGLE_KEY`).
@@ -72,7 +75,7 @@ Folder `bonus-...` berisi lesson tambahan yang di Kaggle tidak wajib buat sertif
 
 - Course berlabel *Legacy* sudah tidak di-maintain Kaggle, jadi ada kemungkinan versi library-nya lama dan perlu sedikit penyesuaian kalau dijalankan di laptop.
 - Snapshot materi diambil dari Kaggle/learntools commit `e9ba66d` (28 Sep 2026), dicek dengan daftar course di Kaggle Learn per 31 Des 2026.
-- Di luar 15 course ini, Kaggle Learn juga punya *Guides* (misalnya 5-Day AI Agents, 5-Day Generative AI, NLP, Model Evaluation) yang bukan course dan tidak dimasukkan di sini.
+- Di luar 17 course ini, Kaggle Learn juga punya *Guides* (misalnya 5-Day AI Agents, 5-Day Generative AI, NLP, Model Evaluation) yang bukan course dan tidak dimasukkan di sini.
 
 ## Lisensi
 
