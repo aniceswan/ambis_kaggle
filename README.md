@@ -61,13 +61,12 @@ Folder `bonus-...` berisi lesson tambahan yang di Kaggle tidak wajib buat sertif
    pip install git+https://github.com/Kaggle/learntools.git
    ```
    `learntools` dipakai notebook latihan buat ngecek jawaban. Beberapa course butuh library tambahan, misalnya `geopandas folium` (Geospatial), `shap pdpbox eli5` (Explainability), `kaggle-environments` (Game AI), `google-cloud-bigquery` (SQL).
-2. Notebook membaca data dari `../input/<nama-dataset>/...`. Jadi download dataset ke folder `input/` di dalam folder course. Contoh pakai [Kaggle CLI](https://github.com/Kaggle/kaggle-api):
-   ```bash
-   cd courses/05-intro-to-machine-learning
-   kaggle datasets download -d dansbecker/melbourne-housing-snapshot -p input/melbourne-housing-snapshot --unzip
-   ```
-   Daftar dataset tiap course ada di README course-nya. Folder `input/` sudah di-ignore git.
-3. Course SQL dan Advanced SQL memakai BigQuery, jadi paling enak dijalankan di Kaggle (Opsi A).
+2. Dataset tidak ikut disimpan di repo (ukurannya besar dan lisensinya beda-beda). Sebagai gantinya, tiap notebook yang butuh data punya sel **Siapkan dataset** di bagian atas. Sel itu otomatis dilewati di Kaggle, dan di laptop atau Colab akan download dataset lewat `kagglehub` ke folder `input/` di dalam folder course, persis di path yang dibaca kode aslinya (`../input/<nama-dataset>/...`). Yang perlu kamu siapkan:
+   - `pip install kagglehub`
+   - Token API Kaggle: kaggle.com > Settings > API > **Create New Token**, simpan `kaggle.json` di `~/.kaggle/` (atau set `KAGGLE_USERNAME` dan `KAGGLE_KEY`).
+   - Untuk data kompetisi (misalnya Titanic, House Prices, `home-data-for-ml-course`, Store Sales), klik **Join Competition** dan setuju aturannya di halaman kompetisinya dulu. Link-nya ada di sel tersebut.
+   Daftar dataset tiap course juga ada di README course-nya. Folder `input/` sudah di-ignore git.
+3. Course SQL dan Advanced SQL memakai BigQuery, jadi datanya tidak bisa didownload. Notebook-nya diberi catatan di bagian atas; paling enak dijalankan di Kaggle (Opsi A).
 
 ## Catatan
 

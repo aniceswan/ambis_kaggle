@@ -20,7 +20,7 @@ Tiap folder lesson berisi `tutorial.ipynb` (materi) dan `exercise.ipynb` (latiha
 
 ## Dataset yang dipakai
 
-Kalau jalan di Kaggle, dataset sudah otomatis tersedia. Kalau jalan di laptop, download ke folder `input/` di dalam folder course ini (lihat README utama).
+Kalau jalan di Kaggle, dataset sudah otomatis tersedia. Kalau jalan di laptop, notebook yang butuh data punya sel **Siapkan dataset** di bagian atas yang otomatis download datasetnya ke folder `input/` di dalam folder course ini (lihat README utama).
 
 - [bigquery/google-analytics-sample](https://www.kaggle.com/datasets/bigquery/google-analytics-sample)
 - [chicago/chicago-taxi-trips-bq](https://www.kaggle.com/datasets/chicago/chicago-taxi-trips-bq)
